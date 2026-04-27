@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+*.log
+*.pdf
+*.tar.gz
+.DS_Store
+Thumbs.db
+coverage/
+.nyc_output/
+dist/
+*.secret
+*.key
+*.pem
+scan-reports/
+data/
